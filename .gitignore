@@ -8,3 +8,7 @@
 # Local tooling
 node_modules/
 .claude/settings.local.json
+
+# Local RTK tooling (not part of the pack)
+.rtk/
+/CLAUDE.md
