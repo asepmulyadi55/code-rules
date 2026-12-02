@@ -1,0 +1,10 @@
+# Secrets: never committed.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local tooling
+node_modules/
+.claude/settings.local.json

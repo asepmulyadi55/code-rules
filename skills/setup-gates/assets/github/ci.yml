@@ -1,0 +1,49 @@
+# Runs on every push to main and every pull request: the same checks as the `finish` skill.
+# A red job only blocks a merge when it is a required status check on the main branch
+# (repository Settings → Branches / Rulesets).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  secrets:
+    name: Secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: node scripts/check-secrets.mjs --all
+
+  docs:
+    name: Docs point at real files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: node scripts/check-docs.mjs
+
+  # Replace this job with the block for the project's stack
+  # (setup-gates skill, references/stack-gates.md): set up the runtime, install from the
+  # lockfile, build with warnings as errors, test, lint, audit dependencies.
+  build:
+    name: Build + test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: echo "No build job configured yet" && exit 1
+
+  scans:
+    name: SAST + dependency/config/secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # The script developers run locally, so the rules cannot drift apart.
+      - run: node scripts/scan.mjs

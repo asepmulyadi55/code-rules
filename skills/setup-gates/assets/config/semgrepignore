@@ -1,0 +1,11 @@
+# Generated or third-party code: findings there are not ours to fix.
+# Keep only the folders this project has; add generated ones (migrations, API clients).
+node_modules/
+**/bin/
+**/obj/
+**/dist/
+**/build/
+**/.next/
+**/.venv/
+**/target/
+**/vendor/

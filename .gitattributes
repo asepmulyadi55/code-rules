@@ -1,0 +1,4 @@
+# Files the skills copy into projects keep LF on every machine: a shell hook with CRLF
+# fails on Linux and macOS, and a changed line ending changes a managed file's hash.
+skills/** text eol=lf
+*.mjs text eol=lf

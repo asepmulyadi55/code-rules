@@ -1,0 +1,5 @@
+{
+  "semgrep": ["p/default", "p/secrets"],
+  "skipDirs": ["**/node_modules", "**/bin", "**/obj", "**/dist", "**/build", "**/.next", "**/.venv", "**/target"],
+  "severity": "HIGH,CRITICAL"
+}
