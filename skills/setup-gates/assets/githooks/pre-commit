@@ -1,5 +1,5 @@
 #!/bin/sh
 # Refuses commits that stage credentials. Enabled by: node scripts/install-hooks.mjs
-# Managed by the codebase pack: do not edit in the project.
+# Managed by the code-rules pack: do not edit in the project.
 command -v node >/dev/null 2>&1 || { echo "pre-commit: node not found, secret scan skipped" >&2; exit 0; }
 exec node "$(git rev-parse --show-toplevel)/scripts/check-secrets.mjs"

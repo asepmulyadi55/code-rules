@@ -3,7 +3,7 @@
 // Each clone needs it once (git does not carry the setting). Wire it into the project's
 // install step where there is one (npm "prepare", a Makefile target, the setup doc).
 // A silent no-op where there is no git checkout (container builds).
-// Managed by the codebase pack: do not edit in the project.
+// Managed by the code-rules pack: do not edit in the project.
 import { chmodSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';

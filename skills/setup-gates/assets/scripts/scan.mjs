@@ -12,7 +12,7 @@
 //     "severity": "HIGH,CRITICAL" }
 // Accepted findings, each with its reason next to it: .semgrepignore (paths), an inline
 // `nosemgrep` comment, .trivyignore.yaml. Never a blanket switch-off.
-// Managed by the codebase pack: change settings in .scan.json, not here.
+// Managed by the code-rules pack: change settings in .scan.json, not here.
 import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';

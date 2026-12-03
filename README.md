@@ -1,4 +1,4 @@
-# codebase
+# code-rules
 
 Agent skills that give every project the same foundation: the documents an AI coding agent
 (and a developer on a new machine) needs to work well, the engineering rules the code
@@ -12,7 +12,7 @@ the first time and keep it current.
 ## Install
 
 ```bash
-npx skills add asepmulyadi55/codebase -g
+npx skills add asepmulyadi55/code-rules -g
 ```
 
 `-g` installs for every project on the machine; leave it out to install into one project.

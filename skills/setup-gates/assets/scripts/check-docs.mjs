@@ -10,7 +10,7 @@
 // document declares:   <!-- check-docs: roots apps/web, apps/api -->
 // Not checked: fenced code blocks, URLs, patterns (*, <name>, {a,b}, ...), and any line
 // holding "check-docs: ignore".
-// Managed by the codebase pack: do not edit in the project.
+// Managed by the code-rules pack: do not edit in the project.
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';

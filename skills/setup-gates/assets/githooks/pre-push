@@ -1,5 +1,5 @@
 #!/bin/sh
 # Refuses pushes whose new commits hold credentials, including commits made with --no-verify.
-# Managed by the codebase pack: do not edit in the project.
+# Managed by the code-rules pack: do not edit in the project.
 command -v node >/dev/null 2>&1 || { echo "pre-push: node not found, secret scan skipped" >&2; exit 0; }
 exec node "$(git rev-parse --show-toplevel)/scripts/check-secrets.mjs" --push

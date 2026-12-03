@@ -1,6 +1,6 @@
 ---
 name: sync-pack
-description: Bring a project up to the installed version of the codebase pack after the pack was updated - replace the managed files (engineering baseline, scan scripts, git hooks), apply template changes to the project's own documents and skills as targeted edits, and record the new version. Use after `npx skills update`, when the finish skill reports a newer pack, or when asked to "sync the pack", "update the baseline", "apply the latest standard", "sync pack", "update standar project".
+description: Bring a project up to the installed version of the code-rules pack after the pack was updated - replace the managed files (engineering baseline, scan scripts, git hooks), apply template changes to the project's own documents and skills as targeted edits, and record the new version. Use after `npx skills update`, when the finish skill reports a newer pack, or when asked to "sync the pack", "update the baseline", "apply the latest standard", "sync pack", "update standar project".
 ---
 
 # Sync a project with the pack

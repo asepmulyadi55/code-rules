@@ -55,7 +55,7 @@ row to "Adaptations of the baseline" in `AGENTS.md`.
 
 ```json
 {
-  "pack": "codebase",
+  "pack": "code-rules",
   "version": "<contents of this skill's VERSION file>",
   "updated": "<YYYY-MM-DD>",
   "stack": {

@@ -2,7 +2,7 @@
 trigger: always_on
 ---
 
-<!-- Managed by the codebase pack. Identical in every project: do not edit it here.
+<!-- Managed by the code-rules pack. Identical in every project: do not edit it here.
      Project specifics and deliberate exceptions go in AGENTS.md ("Adaptations"). -->
 
 # Engineering Baseline

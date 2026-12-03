@@ -12,7 +12,7 @@
 //   { "blockedFiles": [["(^|/)appsettings\\.json$", "real settings file; commit the .example"]],
 //     "allowFiles":   ["(^|/)tests/fixtures/dummy\\.pem$"],
 //     "skipPaths":    ["(^|/)locales/"] }
-// Managed by the codebase pack: change settings in .secretscan.json, not here.
+// Managed by the code-rules pack: change settings in .secretscan.json, not here.
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 
